@@ -2,30 +2,44 @@
 		
 ## Data Sources		
 Brazilian E-Commerce Public Dataset by Olist
+
 This is a Brazilian ecommerce public dataset of orders made at Olist Store. The dataset has information of 100k orders from 2016 to 2018 made at multiple marketplaces in Brazil
-Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
+
+Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce	
+
+Marketing Funnel by Olist
+
+This is a marketing funnel dataset from sellers that filled-in requests of contact to sell their products on Olist Store. The dataset has information of 8k Marketing Qualified Leads (MQLs) that requested contact between Jun. 1st 2017 and Jun 1st 2018. They were randomly sampled from the total of MQLs.
+	
+Source: https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist
+
+Translated Olist E-Commerce Reviews
+
+Modified from Brazilian E-Commerce Public Dataset by Olist. Replaced original Portuguese columns with English translations: review_comment_title (translated via Google Cloud API), review_comment_message (translated via Google Cloud API)
+
+Source: https://www.kaggle.com/datasets/pavelgrigoryev/olist-order-reviews-translated
 		
 ## Datasets Overview		
-Brazilian E-Commerce Public Dataset by Olist:
-Customers Dataset
-Geolocation Dataset
-Order Items Dataset
-Payments Dataset
-Order Reviews Dataset
-Order Dataset
-Products Dataset
-Sellers Dataset
-Category Name Translation
-Marketing Funnel by Olist - An auxiliary dataset with information on Marketing Qualified Leads (MQLs):
-Closed Deals Dataset
-Marketing Qualified Leads
+Brazilian E-Commerce Public Dataset by Olist:  
+Customers Dataset  
+Geolocation Dataset  
+Order Items Dataset  
+Payments Dataset  
+Order Reviews Dataset  
+Order Dataset  
+Products Dataset  
+Sellers Dataset  
+Category Name Translation  
+Marketing Funnel by Olist - An auxiliary dataset with information on Marketing Qualified Leads (MQLs):  
+Closed Deals Dataset  
+Marketing Qualified Leads  
 Olist Order Reviews Translated - An auxiliary dataset of customer reviews translated into English
 		
 ## Dataset 1: Customers Dataset					
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	99441	
-**Columns:** 5		
-**Description:**  This dataset has information about the customer and its location		
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  		
+**Rows:** 99441  
+**Columns:** 5  		
+**Description:**  This dataset has information about the customer and its location  		
 ### Columns Description		
 | Column name | Description | Type		
 |------------|-------------|-------------|		
@@ -36,10 +50,10 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | customer_state        | customer state        | String         |	
 
 ## Dataset 2: Geolocation Dataset		
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	1000163	
-**Columns:** 5		
-**Description:**  This dataset has information Brazilian zip codes and its lat/lng coordinates. Use it to plot maps and find distances between sellers and customers.	
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  		
+**Rows:** 1000163  	
+**Columns:** 5  		
+**Description:**  This dataset has information Brazilian zip codes and its lat/lng coordinates.   Use it to plot maps and find distances between sellers and customers.  	
 ### Columns Description		
 | Column name | Description | Type		
 |------------|-------------|-------------|		
@@ -50,10 +64,10 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | geolocation_state        | state        | String         |
 
 ## Dataset 3: Order Items Dataset		
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	112650	
-**Columns:** 7		
-**Description:**  This dataset includes data about the items purchased within each order.	
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce	  	
+**Rows:** 112650  	
+**Columns:** 7  		
+**Description:**  This dataset includes data about the items purchased within each order  	
 ### Columns Description	
 | Column name | Description | Type |
 |------------|-------------|------|
@@ -65,11 +79,11 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | price | item price | Float |
 | freight_value | item freight value item (if an order has more than one item the freight value is splitted between items) | Float |
 		
-## Dataset 4: Payments Dataset		
+## Dataset 4: Payments Dataset  		
 **Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	103886	
-**Columns:** 5		
-**Description:**  This dataset has information Brazilian zip codes and its lat/lng coordinates. Use it to plot maps and find distances between sellers and customers.	
+**Rows:** 103886  	
+**Columns:** 5  		
+**Description:**  This dataset has information Brazilian zip codes and its lat/lng coordinates. Use it to plot maps and find distances between sellers and customers  	
 ### Columns Description	
 | Column name | Description | Type |
 |------------|-------------|------|
@@ -80,10 +94,10 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | payment_value | transaction value | Float |
 
 ## Dataset 5: Order Reviews Dataset		
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	99224	
-**Columns:** 7		
-**Description:** This dataset includes data about the reviews made by the customers. 
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  	  	
+**Rows:** 99224  	
+**Columns:** 7  		
+**Description:** This dataset includes data about the reviews made by the customers.   
 | Column name | Description | Type |
 |------------|-------------|------|
 | review_id | unique review identifier | UUID |
@@ -94,11 +108,11 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | review_creation_date | date in which the satisfaction survey was sent to the customer | DateTime |
 | review_answer_timestamp | satisfaction survey answer timestamp | DateTime |
 
-## Dataset 6: Order Dataset		
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	99441	
-**Columns:** 8		
-**Description:** This is the core dataset. From each order you might find all other information
+## Dataset 6: Order Dataset  		
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  		
+**Rows:** 99441  	
+**Columns:** 8  	
+**Description:** This is the core dataset. From each order you might find all other information  
 | Column name | Description | Type |
 |------------|-------------|------|
 | order_id | unique identifier of the order | UUID |
@@ -110,11 +124,11 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | order_delivered_customer_date | actual order delivery date to the customer | DateTime |
 | order_estimated_delivery_date | estimated delivery date informed to the customer at the purchase moment | DateTime |
 
-## Dataset 7: Products Dataset		
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	32951	
-**Columns:** 9		
-**Description:** This dataset includes data about the products sold by Olist.
+## Dataset 7: Products Dataset  		
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  		
+**Rows:** 32951  	
+**Columns:** 9  		
+**Description:** This dataset includes data about the products sold by Olist.  
 | Column name | Description | Type |
 |------------|-------------|------|
 | product_id | unique product identifier | UUID |
@@ -127,11 +141,11 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | product_height_cm | product height measured in centimeters | Float |
 | product_width_cm | product width measured in centimeters | Float |
 
-## Dataset 8: Sellers Dataset		
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	3095	
-**Columns:** 4		
-**Description:** This dataset includes data about the sellers that fulfilled orders made at Olist
+## Dataset 8: Sellers Dataset  		
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  	
+**Rows:** 3095  	
+**Columns:** 4  		
+**Description:** This dataset includes data about the sellers that fulfilled orders made at Olist  
 | Column name | Description | Type |
 |------------|-------------|------|
 | seller_id | seller unique identifier | UUID |
@@ -140,20 +154,20 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | seller_state | seller state | String |
 
 ## Dataset 9: Category Name Translation		
-**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce		
-**Rows:**	71	
-**Columns:** 2		
-**Description:** Translates the product_category_name to English
+**Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  		
+**Rows:** 71  	
+**Columns:** 2  		
+**Description:** Translates the product_category_name to English  
 | Column name | Description | Type |
 |------------|-------------|------|
 | product_category_name | category name in Portuguese | String |
 | product_category_name_english | category name in English | String |
 
-## Dataset 10:  Closed Deals Dataset
-**Source:** https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist		
-**Rows:**	842	
-**Columns:** 14		
-**Description:** After a qualified lead fills in a form at a landing page he is contacted by a Sales Development Representative. At this step some information is checked and more information about the lead is gathered.
+## Dataset 10:  Closed Deals Dataset  
+**Source:** https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist  		
+**Rows:** 842  	
+**Columns:** 14  		
+**Description:** After a qualified lead fills in a form at a landing page he is contacted by a Sales Development Representative. At this step some information is checked and more information about the lead is gathered.  
 | Column name | Description | Type |
 |------------|-------------|------|
 | mql_id | Marketing Qualified Lead id | UUID |
@@ -171,11 +185,11 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | declared_product_catalog_size | Lead declared catalog size (informed on contact) | Float |
 | declared_monthly_revenue | Lead declared estimated monthly revenue (informed on contact) | Float |
 
-## Dataset 11:  Marketing Qualified Leads
-**Source:** https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist		
-**Rows:**	8000	
-**Columns:** 4		
-**Description:** After a lead fills in a form at a landing page, a filter is made to select the ones that are qualified to sell their products at Olist. They are the Marketing Qualified Leads (MQLs).
+## Dataset 11:  Marketing Qualified Leads  
+**Source:** https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist  		
+**Rows:** 8000  	
+**Columns:** 4  		
+**Description:** After a lead fills in a form at a landing page, a filter is made to select the ones that are qualified to sell their products at Olist. They are the Marketing Qualified Leads (MQLs).  
 | Column name | Description | Type |
 |------------|-------------|------|
 | mql_id | Marketing Qualified Lead id | UUID |
@@ -183,11 +197,11 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | landing_page_id | Landing page id where the lead was acquired | UUID |
 | origin | Type of media where the lead was acquired | String |
 
-## Dataset 12:  Translated Olist E-Commerce Reviews
-**Source:** https://www.kaggle.com/datasets/pavelgrigoryev/olist-order-reviews-translated		
-**Rows:**	100000	
-**Columns:** 7		
-**Description:** Replaced original Portuguese columns with English translations
+## Dataset 12:  Translated Olist E-Commerce Reviews  
+**Source:** https://www.kaggle.com/datasets/pavelgrigoryev/olist-order-reviews-translated  		
+**Rows:** 100000  	
+**Columns:** 7  		
+**Description:** Replaced original Portuguese columns with English translations  
 | Column name | Description | Type |
 |------------|-------------|------|
 | review_id | unique review identifier | UUID |
@@ -199,5 +213,5 @@ Olist Order Reviews Translated - An auxiliary dataset of customer reviews transl
 | review_answer_timestamp | satisfaction survey answer timestamp | DateTime |
 
 ## Target Variables	
-Customer Satisfaction (CSAT)
-Delivery Time	
+Customer Satisfaction (CSAT)  
+Delivery Time  	
