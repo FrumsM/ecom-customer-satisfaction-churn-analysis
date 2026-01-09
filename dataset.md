@@ -226,6 +226,14 @@ Source: https://www.kaggle.com/datasets/pavelgrigoryev/olist-order-reviews-trans
 | review_creation_date | date in which the satisfaction survey was sent to the customer | DateTime |
 | review_answer_timestamp | satisfaction survey answer timestamp | DateTime |
 
+## Dataset Relationships
+**Figure 1. Brazilian E-Commerce Public Dataset by Olist Data Schema**  
+![Data Schema 1](images/Main%20Data%20schema.png)
+
+**Figure 2. Marketing Funnel Data Schema**  
+![Data Schema 2](images/Marketing%20Funnel%20schema.png)
+
+
 ## Target Variable
 Customer Satisfaction (CSAT)
 - **Description:** Customer satisfaction score based on post-purchase reviews
