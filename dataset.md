@@ -18,6 +18,12 @@ Source: https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist
 Modified from Brazilian E-Commerce Public Dataset by Olist. Replaced original Portuguese columns with English translations: review_comment_title (translated via Google Cloud API), review_comment_message (translated via Google Cloud API)
 
 Source: https://www.kaggle.com/datasets/pavelgrigoryev/olist-order-reviews-translated
+
+4. Brazilian Cities
+
+This dataset is a compilation of several publicly available information about Brazilian Municipalities.
+
+Source: https://www.kaggle.com/datasets/crisparada/brazilian-cities?select=BRAZIL_CITIES_REV2022.CSV
 		
 ## Datasets Overview		
 1. Brazilian E-Commerce Public Dataset by Olist
@@ -40,6 +46,10 @@ Source: https://www.kaggle.com/datasets/pavelgrigoryev/olist-order-reviews-trans
 3. Olist Order Reviews Translated
 
 - Order Reviews Dataset Translated
+
+4. Brazilian Cities
+
+- Brazilian Cities Dataset
    
 ## Dataset 1: Customers Dataset					
 - **Source:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce  		
@@ -225,6 +235,25 @@ Source: https://www.kaggle.com/datasets/pavelgrigoryev/olist-order-reviews-trans
 | review_comment_message | comment message from the review left by the customer, in Portuguese | String |
 | review_creation_date | date in which the satisfaction survey was sent to the customer | DateTime |
 | review_answer_timestamp | satisfaction survey answer timestamp | DateTime |
+
+## Dataset 13:  Brazilian Cities Dataset  
+- **Source:** https://www.kaggle.com/datasets/crisparada/brazilian-cities?select=BRAZIL_CITIES_REV2022.CSV  		
+- **Rows:** 5578  	
+- **Columns:** 10  		
+- **Description:** Key socio-economic indicators for Brazilian municipalities, focusing on development, economy, and demography.
+### Columns Description	 
+| Column name | Description | Type |
+|------------|-------------|------|
+| CITY | Name of the City | String |
+| IDHM | HDI Human Development Index (0-1 scale) | Float |
+| GDP_CAPITA | Gross Domestic Product per capita | Float |
+| GVA_SERVICES | Gross Value Added - Services | Integer |
+| RURAL_URBAN | Rural or Urban Tipology | String |
+| IBGE_RES_POP | Total resident population | Integer |
+| IBGE_15-59 | Working-age population (15-59 years) | Integer |
+| GVA_PUBLIC | Gross Value Added - Public Services | Integer |
+| GDP | Total Gross Domestic Product | Integer |
+| AREA | Municipality area in square kilometers | Float |
 
 ## Dataset Relationships
 **Figure 1. Brazilian E-Commerce Public Dataset by Olist Data Schema**  
