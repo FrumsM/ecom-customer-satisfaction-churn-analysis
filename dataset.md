@@ -255,7 +255,6 @@ Source: https://www.kaggle.com/datasets/crisparada/brazilian-cities?select=BRAZI
 | GDP | Total Gross Domestic Product | Integer |
 | AREA | Municipality area in square kilometers | Float |
 
-## Detailed Feature Analysis (Dataset 13)
 1. CITY
 - **Type:** Text
 - **Distinct:** 5300 (95.0%)
