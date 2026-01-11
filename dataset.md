@@ -255,6 +255,81 @@ Source: https://www.kaggle.com/datasets/crisparada/brazilian-cities?select=BRAZI
 | GDP | Total Gross Domestic Product | Integer |
 | AREA | Municipality area in square kilometers | Float |
 
+## Detailed Feature Analysis (Dataset 13)
+1. CITY
+- **Type:** Text
+- **Distinct:** 5300 (95.0%)
+- **Missing:** 0 (0.0%)
+
+2. IDHM 
+- **Type:** Real number (ℝ)
+- **Mean:** 0.65801309
+- **Min / Max:** 0 / 0.862
+- **Distinct:** 350 (6.3%)
+- **Zeros:** 10 (0.2%)
+- **Missing:** 0 (0.0%)
+
+3. GDP_CAPITA
+- **Type:** Real number (ℝ)
+- **Mean:** 21110.828
+- **Min / Max:** 0 / 314638
+- **Distinct:** 5046 (90.5%)
+- **Zeros:** 5 (0.1%)
+- **Missing:** 0 (0.0%)
+
+4. GVA_SERVICES
+- **Type:** Real number (ℝ)
+- **Mean:** 541092.57
+- **Min / Max:** 0 / 4.6465699 × 10⁸
+- **Distinct:** 5460 (97.9%)
+- **Zeros:** 5 (0.1%)
+- **Missing:** 0 (0.0%)
+
+5. RURAL_URBAN
+- **Type:** Categorical
+- **Distinct:** 7 (0.1%)
+- **Missing:** 0 (0.0%)
+
+6. IBGE_RES_POP
+- **Type:** Real number (ℝ)
+- **Mean:** 34223.131
+- **Min / Max:** 0 / 11253503
+- **Distinct:** 5044 (90.4%)
+- **Zeros:** 10 (0.2%)
+- **Missing:** 0 (0.0%)
+
+7. IBGE_15-59
+- **Type:** Real number (ℝ)
+- **Mean:** 18184.187
+- **Min / Max:** 0 / 7058221
+- **Distinct:** 4478 (80.3%)
+- **Zeros:** 10 (0.2%)
+- **Missing:** 0 (0.0%)
+
+8. GVA_PUBLIC
+- **Type:** Real number (ℝ)
+- **Mean:** 169565.15
+- **Min / Max:** 0 / 92051448
+- **Distinct:** 5435 (97.4%)
+- **Zeros:** 5 (0.1%)
+- **Missing:** 0 (0.0%)
+
+9. GDP (Total GDP)
+- **Type:** Real number (ℝ)
+- **Mean:** 1124331.6
+- **Min / Max:** 0 / 6.8703589 × 10⁸
+- **Distinct:** 5530 (99.1%)
+- **Zeros:** 5 (0.1%)
+- **Missing:** 0 (0.0%)
+
+10. AREA
+- **Type:** Real number (ℝ)
+- **Mean:** 1526.0826
+- **Min / Max:** 0 / 159533.33
+- **Distinct:** 5556 (99.6%)
+- **Zeros:** 3 (0.1%)
+- **Missing:** 0 (0.0%)
+
 ## Dataset Relationships
 **Figure 1. Brazilian E-Commerce Public Dataset by Olist Data Schema**  
 ![Data Schema 1](images/Main%20Data%20schema.png)
