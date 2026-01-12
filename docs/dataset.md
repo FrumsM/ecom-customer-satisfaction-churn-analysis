@@ -258,10 +258,10 @@ Source: https://www.kaggle.com/datasets/crisparada/brazilian-cities?select=BRAZI
 
 ## Dataset Relationships
 **Figure 1. Brazilian E-Commerce Public Dataset by Olist Data Schema**  
-![Data Schema 1](images/Main%20Data%20schema.png)
+![Data Schema 1](../images/Main%20Data%20schema.png)
 
 **Figure 2. Marketing Funnel Data Schema**  
-![Data Schema 2](images/Marketing%20Funnel%20schema.png)
+![Data Schema 2](../images/Marketing%20Funnel%20schema.png)
 
 
 ## Target Variable
