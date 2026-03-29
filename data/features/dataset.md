@@ -4,7 +4,7 @@ For full description of source datasets, see docs/dataset.md, data/processed/dat
 
 ## Feature Engineering
 
-* Added new engineered features: total_delivery_days — total days from purchase to delivery, delivery_delay — days beyond estimated delivery date (negative = early), not_delivered — flag for undelivered orders, shipping_delay — flag for delays in carrier handoff.
+Added new engineered features
 
 | Column                         | Info    |
 |--------------------------------|---------|
