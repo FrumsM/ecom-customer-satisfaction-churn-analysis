@@ -1,14 +1,9 @@
 # Dataset Overview
-This dataset is a processed version of multiple Brazilian e-commerce and marketing datasets provided by Olist.
-For full description of source datasets, see docs/dataset.md.
+This dataset is a processed version of multiple Brazilian e-commerce and marketing datasets provided by Olist with extra features.
+For full description of source datasets, see docs/dataset.md, data/processed/dataset.md.
 
-## Preprocessing
+## Feature Engineering
 
-* Filled missing coordinates and city statistics using hierarchical imputation (city mean, state mean, neighbor state) and BallTree (KNN) for rural/urban classification.
-* Corrected erroneous or zero-value demographic data for specific cities using external sources.
-* Replaced missing values in marketing/review columns with placeholders ("Did not provide data", "No comment") and imputed missing product dimensions using category averages.
-* Converted timestamp columns to datetime objects and categorical features to category type; translated Portuguese values to English.
-* Extracted temporal features (year, month, season) and created logic flags for inconsistent dates (early_purchase, early_csat, early_delivered).
 * Added new engineered features: total_delivery_days — total days from purchase to delivery, delivery_delay — days beyond estimated delivery date (negative = early), not_delivered — flag for undelivered orders, shipping_delay — flag for delays in carrier handoff.
 
 | Column                         | Info    |
