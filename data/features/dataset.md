@@ -17,10 +17,12 @@ For full description of source datasets, see docs/dataset.md.
 | delivery_delay               | days beyond estimated delivery date (negative = early)  |
 | not_delivered                | flag for undelivered orders |
 | shipping_delay                | flag for delays in carrier handoff |
+| distance_km                | distance between seller and buyer |
+| customer_region                | customer's region from state |
 
 ## Final Dataset
 * **Rows** : 116,580
-* **Columns**: 67
+* **Columns**: 69
 
 ### **Columns and types:**
 ### Orders
@@ -33,6 +35,10 @@ For full description of source datasets, see docs/dataset.md.
 | order_delivered_customer_date   | object  |
 | order_estimated_delivery_date   | object  |
 | shipping_limit_date             | object  |
+| total_delivery_days             | float64 |
+| delivery_delay                  | float64 |
+| shipping_delay                  | int32   |
+| distance_km                     | float64 |
 
 ### Payment
 | Column                         | Type    |
@@ -73,6 +79,8 @@ For full description of source datasets, see docs/dataset.md.
 | geolocation_customer_lng        | float64 |
 | geolocation_customer_city       | object  |
 | geolocation_customer_state      | object  |
+| customer_region                 | object  |
+
 
 ### Seller Geolocation
 | Column                         | Type    |
@@ -125,7 +133,4 @@ For full description of source datasets, see docs/dataset.md.
 | early_delivered         | int64 |
 | early_csat          | int64 |
 | early_purchase                | int64 |
-| total_delivery_days                | float64  |
-| delivery_delay               | float64  |
 | not_delivered                | int32 |
-| shipping_delay                | int32 |
