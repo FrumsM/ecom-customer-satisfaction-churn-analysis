@@ -16,7 +16,7 @@ Added new engineered features
 | customer_region                | customer's region from state |
 
 ## Final Dataset
-* **Rows** : 116,580
+* **Rows** : 116,560
 * **Columns**: 69
 
 ### **Columns and types:**
