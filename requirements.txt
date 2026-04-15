@@ -12,3 +12,6 @@ statsmodels
 jupyter
 notebook
 
+kagglehub
+kaggle
+unidecode
