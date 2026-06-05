@@ -40,6 +40,8 @@ with tab1:
             col1, col2 = st.columns(2)
             col1.metric("Количество строк", df_input.shape[0])
             col2.metric("Количество столбцов", df_input.shape[1])
+            st.write("Предпросмотр данных (первые 5 строк):")
+            st.dataframe(df_input.head())
 
             # Кнопка запуска прогноза
             if st.button("Запустить прогноз", type="primary"):
