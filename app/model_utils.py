@@ -39,22 +39,21 @@ class ColumnSelector(BaseEstimator, TransformerMixin):
 
 
 def get_business_requirements():
-    """Возвращает текстовое описание требований к входному файлу."""
+    """Returns a text description of the input file requirements.."""
     reqs = f"""
-    ### Требования к файлу:
-    1. Формат: **.csv** или **.xlsx**.
-    2. Файл должен содержать следующие колонки:
+    ### File requirements:
+    1. Format: **.csv** or **.xlsx**.
+    2. The file must contain the following columns:
     {', '.join([f'`{f}`' for f in FEATURES])}
-    3. Тип данных: Числовые значения.
+    3. Data type: Numeric values.
     """
     return reqs
 
 
 def predict(df):
     """
-    Принимает DataFrame, возвращает массив с бинарными прогнозами (0 или 1).
+    Takes a DataFrame and returns an array with binary predictions (0 or 1).
     """
-    import joblib
     model = joblib.load('model_pipeline.pkl')
     marketing_cols = ['business_segment', 'lead_type', 'lead_behaviour_profile', 'business_type', 'origin', 'won_date']
     df['has_marketing_features'] = df[marketing_cols].notna().any(axis=1).astype(int)
@@ -79,4 +78,3 @@ def predict(df):
 
     
     return y_pred
-
