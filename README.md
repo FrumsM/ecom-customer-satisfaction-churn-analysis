@@ -1,4 +1,4 @@
-# E-commerce Customer Satisfaction and Churn Analysis
+# E-commerce Customer Satisfaction
 
 This project explores customer satisfaction through data analysis and predictive modeling.
 The main goal is to uncover factors affecting customer experience, and to build analytical tools that help identify clients at risk of leaving.
