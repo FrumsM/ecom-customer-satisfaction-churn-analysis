@@ -6,8 +6,8 @@ The main goal is to uncover factors affecting customer experience, and to build 
 The workflow includes:
 * data collection and preprocessing;
 * exploratory data analysis (EDA);
-* development of predictive models to estimate satisfaction;
-* visualization of insights in an interactive dashboard.
+* development of predictive model and streamlit service to estimate satisfaction;
+* visualization of insights in an interactive dashboard: https://datalens.yandex/cud9s4s2w9rgw.
 
 The project aims to combine analytical rigor with practical business interpretation of customer behavior.
 
@@ -18,4 +18,4 @@ The project aims to combine analytical rigor with practical business interpretat
 * Marat Zalyaliev;
 * Michael Lomakin;
 * Galina Zhibtsova;
-* Kira Volkova 
+* Kira Volkova.
