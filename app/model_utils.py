@@ -20,11 +20,6 @@ FEATURES = [
 ]
 
 
-# data = pd.read_pickle("../data/features/olist_features_df.pkl")
-
-# print(data.head())
-
-
 class ColumnSelector(BaseEstimator, TransformerMixin):
     
     def __init__(self, idx):
@@ -55,6 +50,7 @@ def predict(df):
     Takes a DataFrame and returns an array with binary predictions (0 or 1).
     """
     model = joblib.load('model_pipeline.pkl')
+    threshold = joblib.load('threshold.pkl')
     marketing_cols = ['business_segment', 'lead_type', 'lead_behaviour_profile', 'business_type', 'origin', 'won_date']
     df['has_marketing_features'] = df[marketing_cols].notna().any(axis=1).astype(int)
     df['purchase_date_month'] = pd.to_datetime(df['order_purchase_timestamp']).dt.month
@@ -74,7 +70,9 @@ def predict(df):
     df['seller_public_share'] = df['seller_city_gva_public'] / (df['seller_city_GDP'] + 1)
     df['seller_working_age_share'] = df['seller_city_ibge_15-59'] / (df['seller_city_population'] + 1)
 
-    y_pred = model.predict(df)
+    #y_pred = model.predict(df)
+    y_proba = model.predict_proba(df)[:, 1]
+    y_pred = (y_proba >= threshold).astype(int)
 
     
     return y_pred
